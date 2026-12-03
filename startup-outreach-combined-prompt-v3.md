@@ -157,6 +157,29 @@ Identify and rank the right people: (1) founder/co-founder, (2) CTO/technical co
 
 Rate each company **Strong / Moderate / Weak / Unclear** with a reason, and note the best outreach angle (e.g. AI infrastructure and agent reliability, backend/distributed systems, API and integration reliability, transactional correctness, developer tooling, general engineering introduction). Do not label everything a strong fit.
 
+### 3.6 Work-arrangement check (skip only on confirmation)
+
+I only want remote work, so while researching each startup, check how it hires. **Skip a startup only if you have confirmed that it hires exclusively through onsite or hybrid roles.** The default is always to continue. The burden of proof is on skipping, never on proceeding.
+
+**Counts as confirmed (all of these must hold):**
+
+- You found current, primary-source evidence, such as the official careers page, official job listings, or a statement from the company or its founders.
+- That evidence shows the company's hiring is onsite or hybrid only (for example, "all roles are in-office," "we are an in-person company," or every engineering listing requires a specific office location with no remote option stated anywhere).
+- You found nothing that points to remote hiring.
+
+Record the source URL and the exact finding in the ledger.
+
+**Never skip for any of these (proceed normally):**
+
+- The company hires remotely in any form, including remote roles restricted to a particular country, region, or timezone (for example "Remote (US only)" or "Remote (EU)"). A region restriction does not make a remote role onsite, and it is not my call to exclude it for you. Do not skip based on which region the company is hiring remote staff from.
+- The company is remote-first, remote-friendly, distributed, or has any remote team.
+- The company has a mix of remote and onsite/hybrid roles.
+- It has no open roles or no careers page.
+- The remote policy is unclear, unstated, contradictory, outdated, or only suggested (for example, one office address or a few onsite listings, with no statement that all hiring is onsite).
+- You could not find enough information to decide.
+
+If you are not sure, do not skip. Mark the work arrangement **Unclear** in the ledger and continue to Stage 2.
+
 When a startup is finished, mark it `RESEARCHED` and go to the next. When all are done, **go straight into Stage 2.**
 
 ---
