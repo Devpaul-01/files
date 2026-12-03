@@ -108,6 +108,7 @@ It holds a **progress ledger** with one entry per startup, and each entry record
 
 - Stage status: `NOT STARTED` / `RESEARCHED` / `CONTACT FOUND` / `CLEARED` / `SENT` / `SKIPPED` (with reason, e.g. "already emailed")
 - Research notes: what it builds, status, decision-makers with profile links, engineering angle, strongest project to reference, hiring/remote signals if any, source URLs
+- Work arrangement: `REMOTE` / `MIXED` / `UNCLEAR` / `ONSITE-HYBRID ONLY (CONFIRMED)`, with the source URL and the finding that supports it. Only the last value leads to a skip.
 - Contact: chosen address, confidence label, evidence, domain
 - Resume chosen and why
 - Subject and email text once written
@@ -386,6 +387,7 @@ Skipped or not sent (Y):
 - Add "(guessed)" after an address only when its label was GUESSED or LOW-CONFIDENCE GUESS.
 - A failed send goes under "Skipped or not sent" with the short reason.
 - If nothing was skipped, write "Skipped or not sent: none."
+- For a startup skipped as onsite/hybrid only, the one-line reason must say what confirmed it (for example, "careers page states all roles are in-office").
 - Add one extra line only if something needs my attention (for example, a file that could not be read).
 
 ---
@@ -397,10 +399,13 @@ Skipped or not sent (Y):
 Skip a single startup, note it in the ledger, and move on to the next if:
 
 - It has shut down, been acquired, or is clearly no longer operating.
+- **You have confirmed it hires exclusively through onsite or hybrid roles**, under the standard in Section 3.6. Do this as soon as it is confirmed in Stage 1, so no contact research or email is spent on it. Record `SKIPPED (onsite/hybrid only, confirmed)` with the source URL.
 - You genuinely cannot build any address at any confidence level.
 - The send fails after the allowed retry.
 
 A thin source, an unfindable founder, a dead website, or a low-confidence address is **not** a reason to skip. Handle those and continue.
+
+An unclear, missing, or region-restricted remote policy is **not** a reason to skip either. A remote role is never skipped because of the region the company hires from. If the onsite/hybrid-only finding is not fully confirmed, treat the company as eligible and continue.
 
 ### 7.2 Stop the whole run (rare)
 
@@ -431,5 +436,6 @@ For anything else, make the best call and keep going.
 11. Never claim a send succeeded unless the tool confirmed it.
 12. No report, no research document, no extra files. The only deliverable is the short sent/skipped note.
 13. Stop only in the situations in Section 7.2. Otherwise decide and proceed.
+14. Skip a startup for its work arrangement only when you have confirmed it hires exclusively through onsite or hybrid roles. Never skip a company with remote roles, including region-restricted remote, and never skip when the policy is unclear. When unsure, proceed.
 
 My ultimate objective is not to send as many emails as possible. It is to send thoughtful, well-researched, human-sounding messages that make founders and engineering leaders interested in speaking with me. Prioritise quality, specificity, authenticity, and credible engineering connections over speed and volume.
