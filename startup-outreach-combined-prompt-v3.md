@@ -79,7 +79,8 @@ I want substantive engineering opportunities with foreign/global startups: remot
 - Only remote work that can be done from Oyo State, Nigeria.
 - Do not prioritise Nigerian companies unless I explicitly ask.
 - Do not recommend onsite or hybrid roles.
-- Do not assume a company supports international remote work just because it has a remote team.
+- Do not assume a company supports international remote work just because it has a remote team. This governs what you claim in an email. It is **not** a reason to skip a company.
+- **Skip a startup for its work arrangement only when you have confirmed it hires exclusively through onsite or hybrid roles** (see Section 3.6). Never skip a company because it is remote-friendly but region-restricted, or because its remote policy is unclear.
 
 ### My projects and evidence
 
@@ -132,6 +133,7 @@ Clone and read the files repo, count the startups, post the one-line start messa
 8. The story or motivation behind the company, which is what makes a specific, human opening.
 9. Evidence for each finding.
 10. Fit with my background.
+11. Work arrangement: whether it hires remotely, or only onsite/hybrid (apply Section 3.6).
 
 ### 3.2 Sources (you run the searches yourself)
 
